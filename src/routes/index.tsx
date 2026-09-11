@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import heroGarden from "@/assets/hero-garden.jpg";
 import harvestTable from "@/assets/harvest-table.jpg";
 
@@ -60,12 +60,20 @@ function Index() {
             <span className="px-4 py-1.5">Try</span>
             <span className="px-4 py-1.5">Join</span>
           </div>
-          <a
-            href="#fase-1"
-            className="rounded-full bg-cream px-5 py-2.5 text-sm font-semibold text-brand"
-          >
-            Start een pad
-          </a>
+          <div className="flex items-center gap-2">
+            <Link
+              to="/faq"
+              className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-medium text-cream hover:bg-white/20 transition-all"
+            >
+              FAQ
+            </Link>
+            <a
+              href="#fase-1"
+              className="rounded-full bg-cream px-5 py-2.5 text-sm font-semibold text-brand"
+            >
+              Start een pad
+            </a>
+          </div>
         </nav>
 
         {/* hero */}
@@ -97,6 +105,12 @@ function Index() {
               >
                 Ontdek de paden
               </a>
+              <Link
+                to="/faq"
+                className="rounded-full border border-white/30 bg-white/10 px-7 py-3.5 text-sm font-semibold text-cream backdrop-blur-xl hover:bg-white/20 transition-all"
+              >
+                Veelgestelde vragen
+              </Link>
             </div>
             <div className="mt-10 flex gap-8 border-t border-white/15 pt-6">
               <div>
